@@ -14,25 +14,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-mark" href="index.html" aria-label="Wolf Dominion Studios home">
-        <svg viewBox="0 0 1024 1024" aria-hidden="true">
-          <g transform="translate(512 512) scale(4 4)">
-            <g transform="scale(-1 1)">
-              <path d="M 22 -61 L 97 -105 L 84 -13 L 99 28 L 66 14 L 78 53 L 32 78 L 49 33 L 40 27 L 61 5 L 78 5 L 67 -17 L 78 -74 L 39 -49 Z" fill="#E1E5EB" fill-rule="evenodd"/>
-              <path d="M 19 -50 L 57 -23 L 49 -8 L 22 7 L 13 42 L 34 57 L 21 76 L 5 62 L 5 10 Z" fill="#87919F" fill-rule="evenodd"/>
-              <path d="M 28 17 L 50 5 L 43 20 L 23 29 Z" fill="#C5A365" fill-rule="evenodd"/>
-              <path d="M 41 -40 L 67 -58 L 60 -29 Z" fill="#C5A365" fill-rule="evenodd"/>
-            </g>
-            <g>
-              <path d="M 22 -61 L 97 -105 L 84 -13 L 99 28 L 66 14 L 78 53 L 32 78 L 49 33 L 40 27 L 61 5 L 78 5 L 67 -17 L 78 -74 L 39 -49 Z" fill="#E1E5EB" fill-rule="evenodd"/>
-              <path d="M 19 -50 L 57 -23 L 49 -8 L 22 7 L 13 42 L 34 57 L 21 76 L 5 62 L 5 10 Z" fill="#87919F" fill-rule="evenodd"/>
-              <path d="M 28 17 L 50 5 L 43 20 L 23 29 Z" fill="#C5A365" fill-rule="evenodd"/>
-              <path d="M 41 -40 L 67 -58 L 60 -29 Z" fill="#C5A365" fill-rule="evenodd"/>
-            </g>
-            <path d="M -38 -94 L -13 -81 L 0 -108 L 13 -81 L 38 -94 L 15 -62 L -15 -62 Z" fill="#C5A365" fill-rule="evenodd"/>
-            <path d="M -12 -53 L 12 -53 L 0 -9 Z M -26 88 L 0 65 L 26 88 L 0 112 Z" fill="#E1E5EB" fill-rule="evenodd"/>
-            <path d="M -13 88 L 13 88 L 0 99 Z" fill="#101319" fill-rule="evenodd"/>
-          </g>
-        </svg>
+        <img src="assets/wds-profile.jpg" alt="Wolf Dominion Studios emblem" width="36" height="36">
         <span class="brand-name">Wolf Dominion <span>Studios</span></span>
       </a>
 
@@ -51,7 +33,7 @@
       <div class="container">
         <p class="section-label">Studio Policies &amp; API Disclosures</p>
         <h1>Privacy Policy</h1>
-        <p class="doc-meta">Effective date: 24 December 2026 · Operator: Wolf Dominion Studios · Contact: <a href="mailto:wolfdominion26@gmail.com">wolfdominion26@gmail.com</a></p>
+        <p class="doc-meta">Effective date: 26 December 2026 · Operator: Wolf Dominion Studios · Contact: <a href="mailto:wolfdominion26@gmail.com">wolfdominion26@gmail.com</a></p>
       </div>
     </section>
 
@@ -88,14 +70,13 @@
         <h3>OAuth Scopes Requested</h3>
         <p>The application requests only the minimum scopes necessary for current read-only verification and planned authorized publishing workflows:</p>
         <ul>
-          <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — currently used for read-only verification of the authenticated channel’s identity, unique ID, handle, existing uploads, playlists, video processing status and caption tracks. It also covers future planned publishing operations (not yet implemented in the controller), which will remain disabled until explicitly implemented and authorized by the studio owner.</li>
+          <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — used exclusively for authorized Wolf Dominion Studios channels to verify channel identity, inspect existing uploads/playlists/captions, maintain branding metadata, and perform owner-approved staging, caption, thumbnail, playlist and publication actions gated behind explicit rights clearance and exact-digest approval.</li>
           <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code> — used strictly for read-only retrieval of YouTube Analytics reports (views, estimated minutes watched, average view duration, likes and subscribers gained) for the authorized channel.</li>
         </ul>
 
-        <h3>Currently Implemented vs. Planned Functionality</h3>
+        <h3>Implemented Studio Controller Functionality</h3>
         <ul>
-          <li><strong>Implemented today:</strong> Desktop OAuth 2.0 (PKCE S256), local Windows DPAPI token encryption outside source control, automatic access-token renewal (with single retry on HTTP 401), read-only channel/upload/playlist/caption/analytics calls and local duplicate-upload reconciliation records. No upload, video modification, deletion or scheduling transport is currently implemented.</li>
-          <li><strong>Planned (not yet implemented):</strong> Owner-approved private staging uploads, metadata/thumbnail/caption/playlist updates and scheduling, gated behind explicit approval and rights clearance.</li>
+          <li><strong>Implemented today:</strong> Desktop OAuth 2.0 (PKCE S256), local Windows DPAPI token encryption outside source control, automatic access-token renewal (with single retry on HTTP 401), channel/upload/playlist/caption/analytics verification, local duplicate-upload reconciliation, and owner-approved branding, caption, thumbnail, playlist and publication workflows protected by global hold and rights-clearance safeguards.</li>
         </ul>
 
         <h3>Limited Use Disclosure</h3>

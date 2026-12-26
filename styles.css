@@ -120,10 +120,13 @@ button:focus-visible {
   color: var(--gold);
 }
 
-.brand-mark svg {
+.brand-mark svg,
+.brand-mark img {
   width: 36px;
   height: 36px;
   flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .brand-name {
@@ -177,17 +180,21 @@ main {
   width: 156px;
   height: 156px;
   margin: 0 auto 2rem;
-  padding: 18px;
+  padding: 6px;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 40%, rgba(197, 163, 101, 0.12), rgba(16, 19, 25, 0.25) 70%);
+  background: radial-gradient(circle at 50% 40%, rgba(197, 163, 101, 0.2), rgba(16, 19, 25, 0.35) 70%);
   border: 1px solid var(--gold-soft);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
   animation: gentleSettle 0.7s ease both;
 }
 
-.hero-emblem-wrap svg {
+.hero-emblem-wrap svg,
+.hero-emblem-wrap img {
   width: 100%;
   height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .eyebrow {
@@ -358,24 +365,28 @@ main {
   --emblem-bg: #08292D;
 }
 
-.channel-card--glitch {
-  --accent: #FFCE57;
-  --emblem-bg: #321D32;
+.channel-card--cipher {
+  --accent: #39D9EE;
+  --emblem-bg: #080F18;
 }
 
 .channel-emblem {
   width: 72px;
   height: 72px;
-  padding: 12px;
+  padding: 3px;
   margin-bottom: 1.35rem;
-  border-radius: var(--radius);
+  border-radius: 50%;
   background: var(--emblem-bg);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--accent, var(--gold-soft));
+  overflow: hidden;
 }
 
-.channel-emblem svg {
+.channel-emblem svg,
+.channel-emblem img {
   width: 100%;
   height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .channel-pillar {
